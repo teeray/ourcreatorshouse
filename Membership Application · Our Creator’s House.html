@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Membership Application &amp; Affirmation · Our Creator’s House</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f2;--surface:#fff;--ink:#17201c;--muted:#4b5a52;--line:#c4cfc8;--green:#2f5d4a;--gold:#c8871c;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1512;--surface:#18211c;--ink:#e8eee9;--muted:#a3b2a9;--line:#3a4a41;--green:#7fb89c;--gold:#f2b44d}}
+:root[data-theme="dark"]{--bg:#0f1512;--surface:#18211c;--ink:#e8eee9;--muted:#a3b2a9;--line:#3a4a41;--green:#7fb89c;--gold:#f2b44d}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Figtree",system-ui,sans-serif}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.1}
+header{background:linear-gradient(#121733,#2b2a5c 60%,#a4546b);color:#fff;padding:2rem 1.5rem 4rem}
+header .w,.wrap{width:min(860px,100%);margin:0 auto}
+header a{color:#ffe0a3;text-decoration:none;font-weight:500;margin-right:1.2rem;display:inline-block}
+header h1{font-size:clamp(2.2rem,5.5vw,3.8rem);margin:2.2rem 0 .5rem}
+header p{margin:0;max-width:52ch;color:#fbeedd;font-size:1.1rem}
+.wrap{padding:0 1.5rem}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:.5rem;margin-top:-2rem;padding:2rem clamp(1.1rem,4vw,2.5rem)}
+h2{font-size:clamp(1.7rem,3.6vw,2.2rem);color:var(--green);margin:2.4rem 0 .9rem}
+h2:first-child{margin-top:0}
+p{margin:0 0 1rem}
+ol{padding-left:1.4rem}ol li{margin-bottom:.7rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.2rem}
+.grid .full{grid-column:1/-1}
+@media (max-width:620px){.grid{grid-template-columns:1fr}}
+label{display:block;font-weight:600;font-size:.92rem;margin-bottom:.25rem}
+input{width:100%;padding:.7rem .85rem;font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:.4rem}
+input:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.official{margin-top:2rem;border:1.5px dashed var(--line);border-radius:.4rem;padding:1rem 1.25rem}
+.official h2{font-size:1.4rem;margin:0 0 .5rem}
+.official .grid div{border-bottom:1px solid var(--line);padding:.2rem 0 .3rem;font-size:.92rem;font-weight:600;min-height:2.6rem}
+.bar{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.5rem 0 .6rem}
+.btn{padding:.85rem 1.5rem;border-radius:.6rem;border:2px solid var(--green);background:var(--green);color:#fff;font:600 1rem "Figtree",sans-serif;text-decoration:none;cursor:pointer;display:inline-block}
+.btn.alt{background:transparent;color:var(--green)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn:not(.alt){color:#0f1512}}
+:root[data-theme="dark"] .btn:not(.alt){color:#0f1512}
+.hint{font-size:.9rem;color:var(--muted);max-width:62ch}
+footer{margin-top:3rem;padding:2rem 1.5rem 3rem;text-align:center;color:var(--muted);font-size:.9rem}
+@media print{header a,.bar,.hint.np{display:none}body{background:#fff;color:#000;font-size:11.5pt}header{background:none;color:#000;padding:0 0 1rem}header p{display:none}.paper{border:0;margin:0;padding:0}input{border:0;border-bottom:1px solid #000;border-radius:0;background:none;color:#000}h2{color:#000}}
+</style>
+</head>
+<body>
+<header><div class="w">
+ <a href="https://claude.ai/artifact/3dutamxJ66D7XF6P1ii1Rk">← Home</a><a href="https://claude.ai/artifact/3PjSSvoNe2mHg7gjfc9Boo">Orientation Guide</a><a href="https://claude.ai/artifact/5hrHcrttrFpVCjM6wRDRvH">Code of Ethics</a>
+ <h1>Our Creator’s House<br>Membership Application &amp; Affirmation</h1>
+ <p>Membership is a voluntary declaration of your own sincere belief.</p>
+</div></header>
+
+<div class="wrap"><div class="paper">
+<p>Eligibility for Membership in Our Creator’s House is based upon the Applicant’s own sincere and deeply held religious and spiritual belief in Ultimate Divine Natural Rights (UDNR), granted to Humans by their Creator. OCH does not create this belief for the Applicant. Other than a modest annual administrative fee, there is no ceremony, Sacramental use, purchase, donation, House of Grace attendance or prescribed form of worship required for membership.</p>
+
+<h2>Applicant information</h2>
+<div class="grid">
+ <div><label for="f1">Full Legal Name</label><input id="f1" autocomplete="name"></div>
+ <div><label for="f2">Preferred Name</label><input id="f2"></div>
+ <div><label for="f3">Date of Birth</label><input id="f3" type="date" autocomplete="bday"></div>
+ <div><label for="f4">Telephone</label><input id="f4" type="tel" autocomplete="tel"></div>
+ <div class="full"><label for="f5">Mailing Address</label><input id="f5" autocomplete="street-address"></div>
+ <div><label for="f6">City / State / Zip</label><input id="f6"></div>
+ <div><label for="f7">Email</label><input id="f7" type="email" autocomplete="email"></div>
+</div>
+
+<h2>Membership affirmation</h2>
+<p>By signing this application, I affirm the following:</p>
+<ol>
+<li>I sincerely believe in Ultimate Divine Natural Rights (UDNR), granted to each Human by their own Creator, and recognize the corresponding rights of other members to hold and practice their own distinct religious and spiritual beliefs.</li>
+<li>I understand membership in Our Creator’s House does not require me to participate in ceremonies, use Sacraments, purchase products or adopt any particular form of worship. My religious and spiritual practices remain matters of individual choice. I do realize I will pay a modest administrative fee for operational costs of OCH, which is my voluntary choice.</li>
+<li>If I independently choose to use Sacraments, Sacramental Plants, Flora or Fungi, I agree to approach them with reverence, informed judgment and personal responsibility, consistent with my sincerely held beliefs and the OCH Code of Ethics.</li>
+<li>I am not seeking membership in OCH under a misrepresentation in any capacity, or for any secular or nefarious purpose.</li>
+<li>I agree to respect the privacy, dignity and independent religious beliefs of other members.</li>
+<li>I understand OCH does not organize, supervise or administer religious ceremonies, and that I remain responsible for my own independently chosen religious and spiritual practices.</li>
+<li>I have reviewed the Our Creator’s House Consolidated Foundational Declaration, Orientation Guide, Membership Affirmation &amp; Handbook and Code of Ethics, and agree to abide by the Code of Ethics and the requirements of membership established in the Membership Affirmation &amp; Handbook.</li>
+</ol>
+<p>I understand misrepresentations by me as to my sincere religious beliefs will result in revocation of my membership. I also understand that providing false information and misrepresentations as to my deeply held religious and spiritual beliefs, and my true desire to declare and request membership can result in legal action against me.</p>
+
+<h2>Membership Card and legal acknowledgment</h2>
+<p>I understand that upon acceptance OCH will issue me a physical Membership Card identifying my membership and affiliation with Our Creator’s House.</p>
+<p>I understand that the Membership Card does not grant me Ultimate Divine Natural Rights. OCH believes those rights were granted to me by my Creator. The Membership Card documents my affiliation with the Collective that recognizes and declares that common belief.</p>
+<p>I understand that the Membership Card does not, by itself, establish a legal exemption, authorize possession, cultivation or use of a regulated substance, or guarantee protection from law-enforcement intervention. I understand that the existence and scope of any particular legal protection depends upon the circumstances and applicable law.</p>
+
+<h2>Signature and member affirmation</h2>
+<p>By signing below, I voluntarily request membership in Our Creator’s House.</p>
+<p>I affirm that the statements and representations contained in this Application and Affirmation are true and accurately reflect my own sincere and deeply held religious and spiritual beliefs.</p>
+<p>I affirm that my request for membership is based upon my own sincere belief in Ultimate Divine Natural Rights (UDNR) granted to Humans by their Creator. I understand that OCH does not create these beliefs for me and that my request for membership is my own voluntary declaration of those beliefs.</p>
+<p>I agree to abide by the OCH Code of Ethics and the requirements of membership established in the Membership Affirmation &amp; Handbook.</p>
+<p><strong>I voluntarily declare and affirm my membership in Our Creator’s House.</strong></p>
+<div class="grid">
+ <div><label for="s1">Applicant Signature (type your full name, or sign after printing)</label><input id="s1"></div>
+ <div><label for="s2">Printed Name</label><input id="s2"></div>
+ <div><label for="s3">Date</label><input id="s3" type="date"></div>
+</div>
+
+<div class="official"><h2>For OCH use</h2>
+ <div class="grid"><div>Membership Accepted By:</div><div>Membership Number:</div><div>Effective Date:</div><div>Card Issued:</div></div>
+</div>
+
+<div class="bar">
+ <button class="btn" type="button" id="print">Print or save as PDF</button>
+ <a class="btn alt" href="https://claude.ai/artifact/T9Hb8S2RjtffnrocrDr9MF">Get the editable document (Word or PDF)</a>
+</div>
+<p class="hint np">Anything you type here stays in your browser and is not sent to OCH. Print or save the page, or use the editable document, to keep or submit your completed application.</p>
+</div></div>
+<footer>© Our Creator’s House</footer>
+<script>
+document.getElementById('print').addEventListener('click',function(){try{window.print()}catch(e){alert('Please use your browser’s print command (Ctrl+P or Cmd+P).')}});
+</script>
+</body>
+</html>

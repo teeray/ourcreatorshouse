@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Creator’s House</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f2;--surface:#ffffff;--ink:#17201c;--muted:#4b5a52;--line:#d5ddd7;--green:#2f5d4a;--gold:#c8871c;--night:#121733;--dawn:#f2b44d;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1512;--surface:#18211c;--ink:#e8eee9;--muted:#a3b2a9;--line:#2b3830;--green:#7fb89c;--gold:#f2b44d}}
+:root[data-theme="dark"]{--bg:#0f1512;--surface:#18211c;--ink:#e8eee9;--muted:#a3b2a9;--line:#2b3830;--green:#7fb89c;--gold:#f2b44d}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Figtree",system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.1;margin:0}
+.hero{position:relative;min-height:100svh;background:linear-gradient(#0d1130 0%,#2b2a5c 38%,#a4546b 68%,#f2a65a 88%,#f8d28a 100%);color:#fff;display:flex;align-items:center;overflow:hidden}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;z-index:2;width:min(1100px,100%);margin:0 auto;padding:6rem 1.5rem 12rem}
+.brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.25rem;font-weight:600;position:absolute;top:calc(1.5rem + env(safe-area-inset-top,0px));left:1.5rem;z-index:3}
+.hero h1{font-size:clamp(2.6rem,7.5vw,5.6rem);font-weight:700;max-width:14ch;text-wrap:balance;text-shadow:0 2px 24px rgba(10,12,40,.45)}
+.hero p.sub{font-size:clamp(1.05rem,2vw,1.3rem);max-width:46ch;margin:1.25rem 0 2rem;color:#fbeedd;text-shadow:0 1px 12px rgba(10,12,40,.5)}
+form.join{display:flex;gap:.6rem;flex-wrap:wrap;max-width:520px}
+form.join input{flex:1 1 240px;min-width:0;padding:.95rem 1.1rem;border-radius:.6rem;border:2px solid transparent;font:inherit;background:#fff;color:#17201c}
+form.join button{padding:.95rem 1.6rem;border-radius:.6rem;border:0;background:var(--dawn);color:#1b1304;font:600 1rem "Figtree",sans-serif;cursor:pointer}
+form.join button:hover{background:#ffc766}
+form.join button:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.guide{display:inline-block;margin-top:.4rem;padding:.85rem 1.5rem;border:2px solid #fff;border-radius:.6rem;color:#fff;text-decoration:none;font-weight:600;background:rgba(13,17,48,.35)}
+.guide:hover{background:rgba(13,17,48,.6)}
+form.join input:focus-visible{outline-color:var(--dawn)}
+.msg{min-height:1.5em;margin:.7rem 0 0;font-size:.95rem;color:#fff;text-shadow:0 1px 8px rgba(10,12,40,.6)}
+.msg.err{color:#ffd3c9}
+main section{width:min(1000px,100%);margin:0 auto;padding:5rem 1.5rem 0}
+.who h2,.believe h2,.member h2{font-size:clamp(2rem,4.5vw,3.2rem);color:var(--green);margin-bottom:1.25rem}
+.who{display:grid;grid-template-columns:1fr;gap:1rem}
+.who p{max-width:68ch;margin:0 0 1rem;color:var(--ink)}
+.who .lead{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.35;max-width:36ch;color:var(--ink)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem;margin-top:1.5rem}
+.three div{border-top:3px solid var(--gold);padding-top:1rem}
+.three h3{font-size:1.5rem;margin-bottom:.5rem}
+.three p{margin:0;color:var(--muted)}
+.member .box{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--green);border-radius:.4rem;padding:1.5rem 1.75rem;margin-top:1.25rem;max-width:68ch}
+.member p{max-width:68ch;margin:0 0 1rem}
+.motto{text-align:center;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.5rem,3.2vw,2.3rem);font-weight:600;padding:5rem 1.5rem 3rem;color:var(--green)}
+footer{border-top:1px solid var(--line);padding:2rem 1.5rem 3rem;text-align:center;color:var(--muted);font-size:.9rem}
+footer p{max-width:70ch;margin:.4rem auto}
+@media (prefers-reduced-motion:no-preference){.sun{animation:rise 2.4s ease-out both}@keyframes rise{from{transform:translateY(60px);opacity:.3}to{transform:none;opacity:1}}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="brand">Our Creator’s House</div>
+ <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs><radialGradient id="glow"><stop offset="0" stop-color="#fff3cf" stop-opacity=".95"/><stop offset="1" stop-color="#f8d28a" stop-opacity="0"/></radialGradient></defs>
+  <g class="sun">
+   <circle cx="1040" cy="610" r="330" fill="url(#glow)"/>
+   <g stroke="#ffe6ad" stroke-opacity=".35" stroke-width="3">
+    <path d="M1040 610 L560 120M1040 610 L800 60M1040 610 L1040 40M1040 610 L1280 60M1040 610 L1520 120M1040 610 L400 330M1040 610 L1680 330"/>
+   </g>
+   <circle cx="1040" cy="610" r="92" fill="#fff0c4"/>
+  </g>
+  <path d="M0 700 C220 640 420 690 640 660 C860 630 1060 700 1440 650 L1440 900 L0 900Z" fill="#5a3a4f" opacity=".7"/>
+  <path d="M0 760 C260 710 520 770 760 740 C1000 710 1200 770 1440 730 L1440 900 L0 900Z" fill="#2b2447"/>
+  <path d="M0 830 C300 790 600 840 900 815 C1100 800 1300 830 1440 815 L1440 900 L0 900Z" fill="#14122b"/>
+  <g fill="#14122b">
+   <path d="M120 835 q-4-70 6-120 q10 50 8 120z"/><path d="M126 780 q-40-30-60-70 q40 10 62 50z"/><path d="M130 770 q36-34 66-64 q-14 46-62 70z"/>
+   <path d="M300 840 q-3-50 4-85 q8 36 6 85z"/><path d="M304 805 q-28-20-42-48 q28 6 44 34z"/><path d="M306 800 q26-24 46-44 q-10 32-42 50z"/>
+  </g>
+ </svg>
+ <div class="in">
+  <h1>Rights given by the Creator. Not granted by man.</h1>
+  <p class="sub">Join a global community that recognizes, affirms, and defends our shared belief in Ultimate Divine Natural Rights.</p>
+  <form class="join" id="join" novalidate>
+   <input type="email" id="email" name="email" placeholder="Your email address" autocomplete="email" aria-label="Email address" required>
+   <button type="submit" id="btn">Sign up</button>
+  </form>
+  <p class="msg" id="msg" role="status" aria-live="polite"></p>
+  <a class="guide" href="./Orientation Guide · Our Creator’s House.html">Read the Orientation Guide</a>
+  <a class="guide" href="./Code of Ethics · Our Creator’s House.html">Read the Code of Ethics</a>
+  <a class="guide" href="./Membership Application · Our Creator’s House.html">Membership Application</a>
+ </div>
+</header>
+
+<main>
+ <section class="who" id="who">
+  <h2>Who we are</h2>
+  <p class="lead">A global community of individuals who share a sincere, deeply held belief in Ultimate Divine Natural Rights granted to all of humanity by the Creator.</p>
+  <p>Our Creator’s House (OCH) is a religious organization, not a traditional church. We do not conduct worship services, organize religious ceremonies, or prescribe how anyone must practice their faith or exercise their UDNR.</p>
+  <p>OCH exists to bring together individuals from around the world to collectively declare and defend our shared beliefs and UDNR. We assist others on their faith and spiritual journeys through educational and informational resources about UDNR and historical uses and practices. We also provide Members access to verified Sacraments, Sacramental Plants, and other natural plants, flora, fungi, products, and resources consistent with our beliefs, spiritual practices, standards, and applicable law.</p>
+ </section>
+
+ <section class="believe" id="believe">
+  <h2>What we believe</h2>
+  <div class="three">
+   <div><h3>Creation is for our benefit</h3><p>The Creator provided all natural provisions of Earth, including plants, herbs, flora, fungi, and the seeds from which they grow, for humanity’s use and benefit. These provisions hold substances and nutrients meant to help us maintain our Whole Body Health &amp; Wellness.</p></div>
+   <div><h3>Our rights come from the Creator</h3><p>Our Ultimate Divine Natural Rights are not created or granted by OCH, any human, or any human government. They were divinely and exclusively granted by the Creator to all.</p></div>
+   <div><h3>Faith is personal</h3><p>Each person has the right and responsibility to build their own relationship with the Creator and to practice responsible stewardship of creation. Members may understand and refer to the Creator differently. OCH does not steer anyone’s beliefs or practices.</p></div>
+  </div>
+ </section>
+
+ <section class="member" id="membership">
+  <h2>What membership means</h2>
+  <p>Membership is a voluntary affirmation of your sincere and deeply held religious and spiritual belief in UDNR from the Creator. It connects you with a global community that recognizes, affirms, promotes, and seeks to defend Members and our shared beliefs and rights.</p>
+  <p>OCH supports Members’ rights by providing educational materials, information, resources, and access to available Sacraments and natural products.</p>
+  <div class="box">
+   <p><strong>There is no cost to believe in or practice UDNR.</strong> Those are matters of deeply held religious belief and spiritual practice, not controlled by man. Formal membership requires a modest annual administrative fee that supports the platform, information, and resources OCH provides.</p>
+   <p style="margin:0">No Member is required to use Sacraments, purchase products, make additional donations, attend gatherings, or take part in prescribed worship.</p>
+  </div>
+ </section>
+</main>
+
+<div class="motto">The belief is immutable. The implementation is adaptable.</div>
+
+<footer>
+ <p>Membership does not grant UDNR; we believe those rights were granted by the Creator from the moment of creation. Membership documents affiliation with OCH. It does not independently establish a legal exemption from applicable laws or guarantee protection for religious beliefs and practices.</p>
+ <p>© Our Creator’s House</p>
+</footer>
+
+<script>
+(function(){
+ var form=document.getElementById('join'),email=document.getElementById('email'),btn=document.getElementById('btn'),msg=document.getElementById('msg');
+ var db=null,user=null;
+ function say(t,err){msg.textContent=t;msg.className='msg'+(err?' err':'')}
+ try{
+  if(window.claude&&claude.use){claude.use('db').then(function(d){db=d}).catch(function(){});claude.use('user').then(function(u){user=u}).catch(function(){})}
+ }catch(e){}
+ form.addEventListener('submit',async function(ev){
+  ev.preventDefault();
+  var v=email.value.trim().toLowerCase();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){say('Enter a valid email address, such as name@example.com.',true);email.focus();return}
+  if(!db||!user){say('Sign-up is not available right now. Please try again later.',true);return}
+  btn.disabled=true;say('Saving…');
+  try{
+   var key=await user.id();
+   await db.collection('signups').doc(key).set({email:v,at:new Date().toISOString()});
+   form.reset();say('Thank you. You’re on the list.');
+  }catch(e){say('We couldn’t save your email. Please try again.',true)}
+  btn.disabled=false;
+ });
+})();
+</script>
+</body>
+</html>
