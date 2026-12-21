@@ -30,6 +30,18 @@ form.join button:disabled{opacity:.6;cursor:default}
 :focus-visible{outline:3px solid #fff;outline-offset:2px}
 .guide{display:inline-block;margin-top:.4rem;padding:.85rem 1.5rem;border:2px solid #fff;border-radius:.6rem;color:#fff;text-decoration:none;font-weight:600;background:rgba(13,17,48,.35)}
 .guide:hover{background:rgba(13,17,48,.6)}
+.top-actions{position:absolute;top:calc(1.1rem + env(safe-area-inset-top,0px));right:1.25rem;z-index:3;display:flex;gap:.6rem;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+@media (max-width:640px){.top-actions{top:calc(3.6rem + env(safe-area-inset-top,0px));left:1.5rem;right:auto;justify-content:flex-start}}
+.donate-top{padding:.7rem 1.5rem;border-radius:999px;background:#f2b44d;color:#1b1304;font:700 1rem "Figtree",sans-serif;text-decoration:none;box-shadow:0 4px 18px rgba(10,12,40,.4)}
+.donate-top:hover{background:#ffc766}
+.member-top{padding:.85rem 1.9rem;border-radius:999px;background:#fff;color:#14122b;font:800 1.1rem "Figtree",sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(10,12,40,.5);border:2px solid #fff}
+.member-top:hover{background:#ffe9c2;border-color:#ffe9c2}
+.support{text-align:center;padding:1rem 1.5rem 4.5rem}
+.support h2{font-size:clamp(2rem,5vw,3rem);color:var(--green);margin:0 0 1.5rem}
+.donate-big{display:inline-block;padding:1.3rem 4rem;border-radius:999px;background:#f2b44d;color:#1b1304;font:700 clamp(1.35rem,3.5vw,1.8rem) "Figtree",sans-serif;text-decoration:none;box-shadow:0 8px 28px rgba(200,135,28,.45)}
+.donate-big:hover{background:#ffc766}
+.guide.join-now{background:#fff;color:#14122b;border-color:#fff;margin-right:.5rem}
+.guide.join-now:hover{background:#ffe9c2}
 form.join input:focus-visible{outline-color:var(--dawn)}
 .msg{min-height:1.5em;margin:.7rem 0 0;font-size:.95rem;color:#fff;text-shadow:0 1px 8px rgba(10,12,40,.6)}
 .msg.err{color:#ffd3c9}
@@ -53,6 +65,7 @@ footer p{max-width:70ch;margin:.4rem auto}
 <body>
 <header class="hero">
  <div class="brand">Our Creator’s House</div>
+ <div class="top-actions"><a class="donate-top" href="https://claude.ai/artifact/GvaWaqtUdXUyuDsgP7KhTR">Donate</a><a class="member-top" href="https://claude.ai/artifact/92qhJy2vXzwKhHqi8t4zjF">Become a Member</a></div>
  <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
   <defs><radialGradient id="glow"><stop offset="0" stop-color="#fff3cf" stop-opacity=".95"/><stop offset="1" stop-color="#f8d28a" stop-opacity="0"/></radialGradient></defs>
   <g class="sun">
@@ -78,47 +91,53 @@ footer p{max-width:70ch;margin:.4rem auto}
    <button type="submit" id="btn">Sign up</button>
   </form>
   <p class="msg" id="msg" role="status" aria-live="polite"></p>
-  <a class="guide" href="./Orientation Guide · Our Creator’s House.html">Read the Orientation Guide</a>
-  <a class="guide" href="./Code of Ethics · Our Creator’s House.html">Read the Code of Ethics</a>
-  <a class="guide" href="./Membership Application · Our Creator’s House.html">Membership Application</a>
-  <a class="guide" href="./Membership Affirmation & Handbook · Our Creator’s House.html">Membership Affirmation &amp; Handbook</a>
-  <a class="guide" href="./Operating Policies & Procedures - Final.pdf">Operating Policies and Procedures</a>
-  <a class="guide" href="./American Indian Religious Freedom · P.L. 95-341.html">American Indian Religious Freedom Act</a>
+  <a class="guide" href="https://claude.ai/artifact/3PjSSvoNe2mHg7gjfc9Boo">Read the Orientation Guide</a>
+  <a class="guide" href="https://claude.ai/artifact/VorkFhc6rSVH2kVNiaEE4Y">Faith and Foundational Principles</a>
+  <a class="guide" href="https://claude.ai/artifact/5hrHcrttrFpVCjM6wRDRvH">Read the Code of Ethics</a>
+  <a class="guide" href="https://claude.ai/artifact/Ex5yAUh39UwSGqmYFXh4Kt">Membership Application</a>
+  <a class="guide" href="https://claude.ai/artifact/XXNB57D8tZw9RThbcACYrp">Membership Affirmation &amp; Handbook</a>
+  <a class="guide" href="https://claude.ai/artifact/8geAthxGUHdyEPTKa6jc2k">Operating Policies and Procedures</a>
+  <a class="guide" href="https://claude.ai/artifact/E4GSWAxmtYuWnRUKbBYaoi">American Indian Religious Freedom Act</a>
  </div>
 </header>
 
 <main>
  <section class="who" id="who">
   <h2>Who we are</h2>
-  <p class="lead">A global community of individuals who share a sincere, deeply held belief in Ultimate Divine Natural Rights granted to all of humanity by the Creator.</p>
-  <p>Our Creator’s House (OCH) is a religious organization, not a traditional church. We do not conduct worship services, organize religious ceremonies, or prescribe how anyone must practice their faith or exercise their UDNR.</p>
-  <p>OCH exists to bring together individuals from around the world to collectively declare and defend our shared beliefs and UDNR. We assist others on their faith and spiritual journeys through educational and informational resources about UDNR and historical uses and practices. We also provide Members access to verified Sacraments, Sacramental Plants, and other natural plants, flora, fungi, products, and resources consistent with our beliefs, spiritual practices, standards, and applicable law.</p>
+  <p class="lead">Our Creator’s House (OCH) is an organization, a union, comprised of a global community of like-minded and like-spirited individuals who commonly, yet independently, share a sincere and deeply held religious and spiritual belief in their exercise of Ultimate Divine Natural Rights (UDNR) granted to all of Humanity by Their Creator.</p>
+  <p>We are not a traditional church. We do not conduct worship services, organize ceremonies, or prescribe how anyone must practice their faith, spirituality, or exercise their UDNR. We believe these matters are deeply personal, to be solely addressed by each Individual and Their Creator.</p>
+  <p>OCH exists to bring together Individuals from around the world to collectively declare and defend our shared beliefs in the exercise of our UDNR; assist others in their faith and spiritual journeys through educational and informational resources regarding UDNR and historical uses and practices; provide Members access to verified Sacraments, Sacramental Plants, and other natural plants, flora, fungi, products, and resources consistent with our beliefs, spiritual practices, standards and applicable law.</p>
  </section>
 
  <section class="believe" id="believe">
   <h2>What we believe</h2>
   <div class="three">
-   <div><h3>Creation is for our benefit</h3><p>The Creator provided all natural provisions of Earth, including plants, herbs, flora, fungi, and the seeds from which they grow, for humanity’s use and benefit. These provisions hold substances and nutrients meant to help us maintain our Whole Body Health &amp; Wellness.</p></div>
-   <div><h3>Our rights come from the Creator</h3><p>Our Ultimate Divine Natural Rights are not created or granted by OCH, any human, or any human government. They were divinely and exclusively granted by the Creator to all.</p></div>
-   <div><h3>Faith is personal</h3><p>Each person has the right and responsibility to build their own relationship with the Creator and to practice responsible stewardship of creation. Members may understand and refer to the Creator differently. OCH does not steer anyone’s beliefs or practices.</p></div>
+   <div><h3>Creation is for our benefit</h3><p>We believe The Creator provided all natural provisions of, in and on Earth, including all plants, herbs, flora, fungi, and the seeds from which they grow, for Humanity’s use and benefit. We believe these natural provisions all possess substances and nutrients intended by The Creator to help nourish and heal Humans. These provisions are to also help manage and maintain our Whole Body Health &amp; Wellness.</p></div>
+   <div><h3>Our rights come from the Creator</h3><p>We believe our Ultimate Divine Natural Rights originate with The Creator. Our Rights are not created or granted by OCH, any Human, or Human government. Our UDNR were divinely and exclusively granted by The Creator to All.</p></div>
+   <div><h3>Faith is personal</h3><p>We believe each Human has the right to responsibly develop their own personal relationship with The Creator. This includes the right to exercise an Individual’s sincerely held religious and spiritual beliefs, and to practice responsible stewardship of all natural provisions of Creation. Members may understand and refer to The Creator differently or practice their faith differently from others. OCH does not seek to direct anyone’s beliefs or spiritual practices. Our focus and common goal is to unite and support all Believers in our belief in, and exercise of, UDNR from The Creator; nothing more, nothing less.</p></div>
   </div>
  </section>
 
  <section class="member" id="membership">
   <h2>What membership means</h2>
-  <p>Membership is a voluntary affirmation of your sincere and deeply held religious and spiritual belief in UDNR from the Creator. It connects you with a global community that recognizes, affirms, promotes, and seeks to defend Members and our shared beliefs and rights.</p>
-  <p>OCH supports Members’ rights by providing educational materials, information, resources, and access to available Sacraments and natural products.</p>
+  <p>Membership in OCH is a voluntary affirmation of One’s sincere, deeply held religious and spiritual belief in exercising UDNR from The Creator. Membership connects individuals with a global community that affirms, promotes, and seeks to defend Members and our shared common beliefs in UDNR.</p>
+  <p>OCH supports and promotes Members’ rights by providing educational materials, information, resources, and access to available Sacraments and natural products.</p>
   <div class="box">
-   <p><strong>There is no cost to believe in or practice UDNR.</strong> Those are matters of deeply held religious belief and spiritual practice, not controlled by man. Formal membership requires a modest annual administrative fee that supports the platform, information, and resources OCH provides.</p>
-   <p style="margin:0">No Member is required to use Sacraments, purchase products, make additional donations, attend gatherings, or take part in prescribed worship.</p>
+   <p>While One’s belief in UDNR is free, formal membership in OCH requires a modest annual administrative fee to help support OCH and OCH operations in providing the platform, information and resources for Members. <strong>There is no cost to believe in, or practice UDNR.</strong> Those are matters of deeply held religious belief and spiritual practice specific to each Human, not controlled by man.</p>
+   <p style="margin:0">Further, no Member is required to use any Sacraments, purchase products, make additional donations, attend gatherings, or participate in prescribed worship.</p>
   </div>
+  <p style="margin-top:1.25rem">Membership is voluntary and does not grant UDNR; We believe UDNR were granted by The Creator from the moment of Creation. Membership documents affiliation with OCH. It does not guarantee a legal exemption from applicable laws or guarantee protection for religious beliefs and practices. We hope and believe for it.</p>
  </section>
 </main>
 
 <div class="motto">The belief is immutable. The implementation is adaptable.</div>
 
+<div class="support">
+ <h2>Support our services</h2>
+ <a class="donate-big" href="https://claude.ai/artifact/GvaWaqtUdXUyuDsgP7KhTR">Donate</a>
+</div>
+
 <footer>
- <p>Membership does not grant UDNR; we believe those rights were granted by the Creator from the moment of creation. Membership documents affiliation with OCH. It does not independently establish a legal exemption from applicable laws or guarantee protection for religious beliefs and practices.</p>
  <p>© Our Creator’s House</p>
 </footer>
 

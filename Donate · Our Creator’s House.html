@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Support Our Creator’s House · Donate</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f2;--surface:#fff;--ink:#17201c;--muted:#4b5a52;--line:#d5ddd7;--green:#2f5d4a;--gold:#c8871c;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1512;--surface:#18211c;--ink:#e8eee9;--muted:#a3b2a9;--line:#2b3830;--green:#7fb89c;--gold:#f2b44d}}
+:root[data-theme="dark"]{--bg:#0f1512;--surface:#18211c;--ink:#e8eee9;--muted:#a3b2a9;--line:#2b3830;--green:#7fb89c;--gold:#f2b44d}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Figtree",system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.1}
+header{background:linear-gradient(#121733,#2b2a5c 55%,#a4546b 85%,#f2a65a);color:#fff;padding:2rem 1.5rem 6rem}
+header .w,.wrap{width:min(860px,100%);margin:0 auto}
+header a{color:#ffe0a3;text-decoration:none;font-weight:500;margin-right:1.2rem;display:inline-block}
+header h1{font-size:clamp(2.4rem,6.5vw,4.4rem);margin:2.4rem 0 .7rem;max-width:16ch;text-wrap:balance}
+header p{margin:0;max-width:52ch;color:#fbeedd;font-size:1.15rem}
+.wrap{padding:0 1.5rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:.6rem;margin-top:-3rem;padding:2rem clamp(1.2rem,4vw,2.5rem);display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center}
+@media (max-width:620px){.card{grid-template-columns:1fr}}
+.card h2{font-size:2rem;margin:0 0 .3rem;color:var(--green)}
+.card p{margin:0;color:var(--muted)}
+.amt{font-family:"Cormorant Garamond",Georgia,serif;font-size:3.6rem;font-weight:700;color:var(--ink);line-height:1}
+.act{text-align:center}
+.give{display:inline-block;margin-top:.8rem;padding:.95rem 2rem;border:0;border-radius:.6rem;background:var(--green);color:#fff;font:600 1.05rem "Figtree",sans-serif;cursor:pointer}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .give{color:#0f1512}}
+:root[data-theme="dark"] .give{color:#0f1512}
+.give:disabled{opacity:.55;cursor:not-allowed}
+.status{margin:.7rem 0 0;font-size:.9rem;color:var(--muted)}
+section{padding-top:3rem}
+h2.s{font-size:clamp(1.7rem,3.6vw,2.2rem);color:var(--green);margin:0 0 .8rem}
+p{max-width:66ch;margin:0 0 1rem}
+.note{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:.4rem;padding:1.1rem 1.4rem;max-width:66ch}.note p{margin:0 0 .6rem}.note p:last-child{margin:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+footer{margin-top:4rem;border-top:1px solid var(--line);padding:2rem 1.5rem 3rem;text-align:center;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="w">
+ <a href="https://claude.ai/artifact/3dutamxJ66D7XF6P1ii1Rk">← Home</a><a href="https://claude.ai/artifact/XXNB57D8tZw9RThbcACYrp">Membership Handbook</a>
+ <h1>Support the work of Our Creator’s House</h1>
+ <p>Voluntary contributions help support OCH’s religious mission, educational materials, membership services, and the resources we provide.</p>
+</div></header>
+
+<div class="wrap">
+<div class="card">
+ <div><h2>Donation</h2><p>One-time contribution in support of Our Creator’s House.</p></div>
+ <div class="act">
+  <div class="amt">$100</div>
+  <form id="give" method="post" action="https://Simplecheckout.authorize.net/payment/CatalogPayment.aspx" target="_blank" rel="noopener">
+   <input type="hidden" name="LinkId" id="linkId" value="">
+   <button class="give" type="submit" id="btn" disabled>Donate $100</button>
+  </form>
+  <p class="status" id="status">Secure payment is handled on Authorize.net.</p>
+ </div>
+</div>
+
+<section><h2 class="s">How your contribution is used</h2>
+<p>Voluntary contributions may support OCH’s religious mission, educational materials, research, membership services, administrative expenses, Houses of Grace, Whole Body Health &amp; Wellness initiatives, Sacramental Stewardship, community initiatives, and other activities consistent with the beliefs and mission of OCH.</p></section>
+
+<section><div class="note">
+<p><strong>Giving is always voluntary.</strong> No financial contribution, donation, purchase, or payment is required as a condition of membership, and the amount or frequency of a Member’s contributions does not establish the sincerity of their beliefs.</p>
+<p>OCH does not determine or guarantee the tax treatment of a contribution, and does not represent that a payment is tax-deductible unless OCH is authorized to make that representation. Please consult your own tax advisor.</p>
+</div></section>
+</div>
+<footer>© Our Creator’s House</footer>
+
+<script>
+/* Paste the LinkId from your Authorize.net Simple Checkout button code between the quotes. */
+var LINK_ID = "";
+(function(){
+ var btn=document.getElementById('btn'),st=document.getElementById('status');
+ if(LINK_ID){document.getElementById('linkId').value=LINK_ID;btn.disabled=false}
+ else{btn.textContent='Online giving opens soon';st.textContent='Online giving is not yet available. Please check back soon.'}
+})();
+</script>
+</body>
+</html>

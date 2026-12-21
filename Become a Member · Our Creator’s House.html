@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Become a Member · Our Creator’s House</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f2;--surface:#fff;--ink:#17201c;--muted:#4b5a52;--line:#c4cfc8;--green:#2f5d4a;--gold:#c8871c;--err:#b3261e;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1512;--surface:#18211c;--ink:#e8eee9;--muted:#a3b2a9;--line:#3a4a41;--green:#7fb89c;--gold:#f2b44d;--err:#ff8a80}}
+:root[data-theme="dark"]{--bg:#0f1512;--surface:#18211c;--ink:#e8eee9;--muted:#a3b2a9;--line:#3a4a41;--green:#7fb89c;--gold:#f2b44d;--err:#ff8a80}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Figtree",system-ui,sans-serif}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.1}
+header{background:linear-gradient(#121733,#2b2a5c 60%,#a4546b);color:#fff;padding:2rem 1.5rem 4.5rem}
+header .w,.wrap{width:min(780px,100%);margin:0 auto}
+header a{color:#ffe0a3;text-decoration:none;font-weight:500;margin-right:1.2rem;display:inline-block}
+header h1{font-size:clamp(2.4rem,6vw,4rem);margin:2.2rem 0 .5rem}
+header p{margin:0;color:#fbeedd;font-size:1.12rem;max-width:52ch}
+.wrap{padding:0 1.5rem}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:.5rem;margin-top:-2.2rem;padding:2rem clamp(1.1rem,4vw,2.5rem)}
+h2{font-size:clamp(1.6rem,3.4vw,2rem);color:var(--green);margin:2rem 0 .8rem}
+h2:first-child{margin-top:0}
+p{margin:0 0 1rem}
+.links a{color:var(--green);font-weight:600}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.2rem}
+.full{grid-column:1/-1}
+@media (max-width:620px){.grid{grid-template-columns:1fr}}
+label{display:block;font-weight:600;font-size:.93rem;margin-bottom:.25rem}
+input[type=text],input[type=number],input[type=file]{width:100%;padding:.7rem .85rem;font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:.4rem}
+input[type=file]{padding:.6rem}
+input:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.help{font-size:.88rem;color:var(--muted);margin:.3rem 0 0}
+.chk{display:flex;gap:.7rem;align-items:flex-start;font-weight:400;font-size:.97rem}
+.chk input{margin-top:.4rem;width:1.1rem;height:1.1rem;flex:none}
+.err{color:var(--err);font-size:.9rem;margin:.3rem 0 0;min-height:1.1em}
+.note{background:var(--bg);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:.4rem;padding:1rem 1.2rem;font-size:.95rem}
+.note p{margin:0}
+button.go{margin-top:1.4rem;padding:1rem 2.2rem;border:0;border-radius:.6rem;background:var(--green);color:#fff;font:600 1.1rem "Figtree",sans-serif;cursor:pointer}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.go{color:#0f1512}}
+:root[data-theme="dark"] button.go{color:#0f1512}
+button.go:disabled{opacity:.55;cursor:not-allowed}
+.status{margin:.9rem 0 0;font-weight:500}
+.done{display:none;text-align:center;padding:2rem 0}
+.done h2{margin:0 0 .6rem}
+footer{margin-top:3rem;padding:2rem 1.5rem 3rem;text-align:center;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="w">
+ <a href="https://claude.ai/artifact/3dutamxJ66D7XF6P1ii1Rk">← Home</a><a href="https://claude.ai/artifact/3PjSSvoNe2mHg7gjfc9Boo">Orientation Guide</a><a href="https://claude.ai/artifact/XXNB57D8tZw9RThbcACYrp">Membership Handbook</a>
+ <h1>Become a Member</h1>
+ <p>Membership is a voluntary declaration of your own sincere belief in Ultimate Divine Natural Rights.</p>
+</div></header>
+
+<div class="wrap"><div class="paper">
+<div id="formArea">
+<h2>Before you begin</h2>
+<p class="links">Please read the <a href="https://claude.ai/artifact/VorkFhc6rSVH2kVNiaEE4Y">Faith and Foundational Principles</a>, the <a href="https://claude.ai/artifact/3PjSSvoNe2mHg7gjfc9Boo">Orientation Guide</a>, the <a href="https://claude.ai/artifact/XXNB57D8tZw9RThbcACYrp">Membership Handbook</a>, and the <a href="https://claude.ai/artifact/5hrHcrttrFpVCjM6wRDRvH">Code of Ethics</a>. You will also complete the <a href="https://claude.ai/artifact/Ex5yAUh39UwSGqmYFXh4Kt">Membership Application &amp; Affirmation</a>. Formal membership requires a modest annual administrative fee. There is no cost to believe in or practice UDNR.</p>
+
+<form id="f" method="post" enctype="multipart/form-data" target="_blank" novalidate>
+<h2>Your information</h2>
+<div class="grid">
+ <div><label for="first">First name</label><input type="text" id="first" name="fi-sender-firstName" autocomplete="given-name" required><p class="err" data-for="first"></p></div>
+ <div><label for="last">Last name</label><input type="text" id="last" name="fi-sender-lastName" autocomplete="family-name" required><p class="err" data-for="last"></p></div>
+ <div class="full"><label for="street">Legal address: street</label><input type="text" id="street" name="fi-sender-address" autocomplete="street-address" required><p class="err" data-for="street"></p></div>
+ <div><label for="city">City</label><input type="text" id="city" name="fi-sender-city" autocomplete="address-level2" required><p class="err" data-for="city"></p></div>
+ <div><label for="state">State</label><input type="text" id="state" name="fi-text-state" autocomplete="address-level1" required><p class="err" data-for="state"></p></div>
+ <div><label for="zip">ZIP code</label><input type="text" id="zip" name="fi-sender-postcode" autocomplete="postal-code" inputmode="numeric" required><p class="err" data-for="zip"></p></div>
+ <div><label for="age">Age</label><input type="number" id="age" name="fi-number-age" min="1" max="120" inputmode="numeric" required><p class="err" data-for="age"></p></div>
+</div>
+
+<h2>Driver’s license</h2>
+<label for="dl">Upload a photo or scan of your driver’s license</label>
+<input type="file" id="dl" name="fi-file-driversLicense" accept="image/jpeg,image/png,image/webp,application/pdf" required>
+<p class="help">JPG, PNG, or PDF, up to 20 MB. Make sure all text is readable.</p>
+<p class="err" data-for="dl"></p>
+
+<h2>Confirm</h2>
+<label class="chk"><input type="checkbox" id="consent" name="fi-checkbox-consent" value="yes" required><span>I consent to Our Creator’s House collecting and using this information, including my driver’s license image, to review my request for membership.</span></label>
+<p class="err" data-for="consent"></p>
+<label class="chk"><input type="checkbox" id="true" name="fi-checkbox-truthful" value="yes" required><span>The information I have provided is true and accurate.</span></label>
+<p class="err" data-for="true"></p>
+<div class="note"><p>OCH keeps membership records confidential and limits access to authorized personnel (see Section 13 of the Membership Handbook). Membership is based on your own sincere belief and cannot be purchased.</p></div>
+
+<button class="go" type="submit" id="btn" disabled>Submit</button>
+<p class="status" id="status" role="status" aria-live="polite"></p>
+</form>
+</div>
+
+<div class="done" id="done" tabindex="-1">
+ <h2>Thank you</h2>
+ <p>We received your request. Please also complete the <a href="https://claude.ai/artifact/Ex5yAUh39UwSGqmYFXh4Kt" style="color:var(--green);font-weight:600">Membership Application &amp; Affirmation</a> if you haven’t yet.</p>
+</div>
+</div></div>
+<footer>© Our Creator’s House</footer>
+
+<script>
+/* Paste your Forminit Form ID between the quotes (the part after /f/ in your form endpoint). Leave empty until the form is set up. */
+var FORMINIT_FORM_ID = "qb1op8fkakh";
+var FORM_ACTION = FORMINIT_FORM_ID ? "https://forminit.com/f/" + FORMINIT_FORM_ID : "";
+document.addEventListener('securitypolicyviolation',function(e){var s=document.getElementById('status');if(s)s.textContent='Blocked: this page’s security settings stopped the submission ('+e.violatedDirective+'). The form cannot send from here.'});
+(function(){
+ var f=document.getElementById('f'),btn=document.getElementById('btn'),st=document.getElementById('status'),sending=false;
+ if(FORM_ACTION){f.action=FORM_ACTION;btn.disabled=false}
+ else{btn.textContent='Applications open soon';st.textContent='Online membership requests are not open yet. Please check back soon.'}
+ function setErr(id,msg){var e=document.querySelector('[data-for="'+id+'"]');if(e)e.textContent=msg||''}
+ function check(){
+  var ok=true;
+  [['first','Please enter your first name.'],['last','Please enter your last name.'],['street','Please enter your street address.'],['city','Please enter your city.'],['state','Please enter your state.']].forEach(function(p){
+   var v=document.getElementById(p[0]).value.trim();setErr(p[0],v?'':p[1]);if(!v)ok=false});
+  ['first','last'].forEach(function(id){var v=document.getElementById(id).value.trim();if(v&&!/^[\p{L}\p{N} .'_-]+$/u.test(v)){setErr(id,'Please use only letters, spaces, hyphens, apostrophes and periods.');ok=false}});
+  var zip=document.getElementById('zip').value.trim();
+  if(!/^\d{5}(-\d{4})?$/.test(zip)){setErr('zip','Enter a 5-digit ZIP code.');ok=false}else setErr('zip','');
+  var age=parseInt(document.getElementById('age').value,10);
+  if(!(age>=1&&age<=120)){setErr('age','Enter your age.');ok=false}else setErr('age','');
+  var file=document.getElementById('dl').files[0];
+  if(!file){setErr('dl','Please upload your driver’s license.');ok=false}
+  else if(file.size>20*1024*1024){setErr('dl','That file is larger than 20 MB.');ok=false}
+  else if(!/^(image\/(jpeg|png|webp)|application\/pdf)$/.test(file.type)){setErr('dl','Please upload a JPG, PNG, or PDF.');ok=false}
+  else setErr('dl','');
+  ['consent','true'].forEach(function(id){var c=document.getElementById(id).checked;setErr(id,c?'':'This box must be checked.');if(!c)ok=false});
+  return ok;
+ }
+ f.addEventListener('submit',function(ev){
+  if(!FORM_ACTION||sending){ev.preventDefault();return}
+  ['first','last'].forEach(function(id){var el=document.getElementById(id);el.value=el.value.replace(/[\u2018\u2019]/g,"'")});
+  if(!check()){ev.preventDefault();st.textContent='Please fix the items marked above.';return}
+  sending=true;btn.disabled=true;st.textContent='Sent. A confirmation page from Forminit should open in a new tab. If it does not, please try again.';setTimeout(function(){sending=false;btn.disabled=false},5000);
+ });
+})();
+</script>
+</body>
+</html>
