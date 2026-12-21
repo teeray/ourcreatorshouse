@@ -30,6 +30,18 @@ form.join button:disabled{opacity:.6;cursor:default}
 :focus-visible{outline:3px solid #fff;outline-offset:2px}
 .guide{display:inline-block;margin-top:.4rem;padding:.85rem 1.5rem;border:2px solid #fff;border-radius:.6rem;color:#fff;text-decoration:none;font-weight:600;background:rgba(13,17,48,.35)}
 .guide:hover{background:rgba(13,17,48,.6)}
+.top-actions{position:absolute;top:calc(1.1rem + env(safe-area-inset-top,0px));right:1.25rem;z-index:3;display:flex;gap:.6rem;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+@media (max-width:640px){.top-actions{top:calc(3.6rem + env(safe-area-inset-top,0px));left:1.5rem;right:auto;justify-content:flex-start}}
+.donate-top{padding:.7rem 1.5rem;border-radius:999px;background:#f2b44d;color:#1b1304;font:700 1rem "Figtree",sans-serif;text-decoration:none;box-shadow:0 4px 18px rgba(10,12,40,.4)}
+.donate-top:hover{background:#ffc766}
+.member-top{padding:.85rem 1.9rem;border-radius:999px;background:#fff;color:#14122b;font:800 1.1rem "Figtree",sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(10,12,40,.5);border:2px solid #fff}
+.member-top:hover{background:#ffe9c2;border-color:#ffe9c2}
+.support{text-align:center;padding:1rem 1.5rem 4.5rem}
+.support h2{font-size:clamp(2rem,5vw,3rem);color:var(--green);margin:0 0 1.5rem}
+.donate-big{display:inline-block;padding:1.3rem 4rem;border-radius:999px;background:#f2b44d;color:#1b1304;font:700 clamp(1.35rem,3.5vw,1.8rem) "Figtree",sans-serif;text-decoration:none;box-shadow:0 8px 28px rgba(200,135,28,.45)}
+.donate-big:hover{background:#ffc766}
+.guide.join-now{background:#fff;color:#14122b;border-color:#fff;margin-right:.5rem}
+.guide.join-now:hover{background:#ffe9c2}
 form.join input:focus-visible{outline-color:var(--dawn)}
 .msg{min-height:1.5em;margin:.7rem 0 0;font-size:.95rem;color:#fff;text-shadow:0 1px 8px rgba(10,12,40,.6)}
 .msg.err{color:#ffd3c9}
@@ -53,6 +65,7 @@ footer p{max-width:70ch;margin:.4rem auto}
 <body>
 <header class="hero">
  <div class="brand">Our Creator’s House</div>
+ <div class="top-actions"><a class="donate-top" href="https://claude.ai/artifact/GvaWaqtUdXUyuDsgP7KhTR">Donate</a><a class="member-top" href="https://claude.ai/artifact/92qhJy2vXzwKhHqi8t4zjF">Become a Member</a></div>
  <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
   <defs><radialGradient id="glow"><stop offset="0" stop-color="#fff3cf" stop-opacity=".95"/><stop offset="1" stop-color="#f8d28a" stop-opacity="0"/></radialGradient></defs>
   <g class="sun">
@@ -118,6 +131,11 @@ footer p{max-width:70ch;margin:.4rem auto}
 </main>
 
 <div class="motto">The belief is immutable. The implementation is adaptable.</div>
+
+<div class="support">
+ <h2>Support our services</h2>
+ <a class="donate-big" href="https://claude.ai/artifact/GvaWaqtUdXUyuDsgP7KhTR">Donate</a>
+</div>
 
 <footer>
  <p>© Our Creator’s House</p>
